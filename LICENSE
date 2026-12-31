@@ -1,0 +1,64 @@
+Cafe Management System - Restricted Use License
+
+Copyright (c) 2026 [Syed Mohammed Yeasin]
+
+1. Definitions
+
+"Software" means the Cafe Management System source code, compiled files,
+documentation, images, and any associated files distributed with this project.
+
+"User" means any individual or organization that receives, accesses, copies,
+downloads, clones, forks, or otherwise obtains the Software.
+
+2. Reservation of Rights
+
+The copyright holder reserves all rights in the Software. No rights are granted
+by implication, estoppel, or otherwise except as expressly stated in this license.
+
+3. Prohibited Uses
+
+Without prior written permission from the copyright holder, a User may not:
+
+a. Copy or reproduce the Software, in whole or in part;
+b. Modify or create derivative works from the Software;
+c. Use, publish, display, distribute, sublicense, lease, lend, sell, or transfer
+   the Software or any derivative work;
+d. Use the Software or any derivative work for personal gain or benefit;
+e. Use the Software or any derivative work for commercial purposes;
+f. Use the Software or any derivative work for academic purposes, including
+   coursework, assignments, research projects, presentations, examinations,
+   demonstrations, or publication;
+g. Incorporate the Software or any part of it into another application,
+   system, service, or product;
+h. Use the Software to train, test, or evaluate a model, dataset, or algorithm;
+   or
+i. Remove or alter copyright notices or this license.
+
+4. No License for Execution or Study
+
+Possessing or receiving the Software does not grant permission to execute it,
+study it, decompile it, reverse engineer it, or use it as a reference. No
+permission is granted merely by public availability of the source code.
+
+5. Enforcement
+
+Unauthorized use may violate copyright law and may result in legal action.
+The copyright holder reserves the right to terminate permission if written
+permission is later granted and then violated.
+
+6. Warranty Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. Limitation of Liability
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR INABILITY TO USE THE SOFTWARE.
+
+8. Governing Terms
+
+This license applies in addition to, and is not replaced by, any terms or
+platform rules imposed by a hosting service.
